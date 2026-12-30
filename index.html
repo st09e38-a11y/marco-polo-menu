@@ -35,7 +35,7 @@ header p{color:var(--mu);margin-top:3px}
 .dish h3{font:900 22px/1.3 var(--se);margin-top:4px}.dish .y{display:block;font-size:36px;margin:2px 0}.dish .y.t{font-size:20px}
 .desc{color:var(--mu);font-size:13px}.opt{font-size:13px;font-weight:700;color:var(--br);border-top:1px dotted var(--go);padding-top:4px;margin-top:5px}
 .low{display:grid;grid-template-columns:1fr 1fr;gap:8px 34px;align-items:start}.sau .w{margin-bottom:4px}
-.low>.sec{grid-column:1/-1;margin:0;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:baseline}.low>.sec h2{border:0;margin:0;padding:0}.low>.sec .list.c2{grid-template-columns:repeat(4,1fr)}
+.ex{grid-column:1/-1;display:flex;gap:34px;align-items:baseline}.ex .sec{margin:0;flex:1;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:baseline}.ex h2{border:0;margin:0;padding:0}.ex .list{display:flex;flex-wrap:wrap;gap:0 24px}.ex .l{flex:1 1 auto}
 .pw{position:relative}.sup{position:absolute;right:-9px;top:-5px;width:78px;text-align:center}.dish .sup .ph{width:78px;height:78px;border-radius:50%;border-width:4px;box-shadow:0 2px 6px #0004}.sup .cap{position:relative;display:inline-block;margin-top:-12px;background:var(--br);color:#fff;font-weight:700;font-size:12px;line-height:1.5;padding:1px 9px;border-radius:20px;white-space:pre}.sup .cap:empty::before{color:#fff}
 h2{font:900 17px/1.4 var(--se);border-bottom:1.5px solid var(--br);padding-bottom:2px;margin-bottom:4px;color:var(--br)}
 .withp{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:center}
@@ -115,19 +115,21 @@ dishes:[{tag:'迷ったらこれ',name:'マルコプレート',desc:'手ごね�
 sauce:{title:'ハンバーグのソース 3種',items:[{name:'ジャポネーゼ',desc:'しょうゆ味の、和風ソース',q:1},{name:'チーズ＆自家製トマト',desc:'とろけたチーズに、自家製のトマトソース',q:1},{name:'アラビアータ',desc:'唐辛子をきかせた、辛いトマトソース',q:1}]},
 wt:'プレートに付くもの',wp:P('soup',{x:85,y:55,z:1.25}),
 with:[{name:'本日のスープ',desc:'野菜の旨みがとけ込んだ、やさしい味。具だくさんです'},{name:'サラダ',desc:'自家製ドレッシングで。りんごのすりおろしの日も',q:1}],
-other:{title:'追加',c2:1,items:[I('ドリンク','+200'),I('ライス or パン','260'),I('ランチのデザート','350'),I('サラダ','400')]},
-foot:'デザートはランチをご注文の方だけの特別価格です　｜　追加のサラダはお持ち帰りもできます'},
+other:{title:'追加',items:[I('ドリンク','+200'),I('ランチのデザート','+350')]},
+single:{title:'単品',items:[I('ライス','260'),I('パン','200'),I('サラダ','400')]},
+foot:'デザートはランチをご注文の方だけの特別価格です　｜　単品のサラダはお持ち帰りもできます'},
 cafe:{title:'Dessert & Café',sub:'ランチのあとも、午後のひとときにも',
 duo:[{photo:P('cake',{y:70}),cap:'お店で焼く、季節のケーキ',q:1},{photo:P('coffee'),cap:'食後のコーヒーと、ゆっくりと'}],
 left:[{title:'デザート',items:[I('本日のパフェ','980'),I('自家製ケーキとアイスのプレートパフェ','800'),I('自家製珈琲ゼリーパフェ','750'),I('コーヒーゼリーとぜんざい 白玉＆アイス','850'),I('ぜんざい＆白玉＆アイス','850'),I('本日のアイス or ジェラート','500'),I('自家製デザート3種盛り','1000')]}],
-right:[{title:'お食事（ランチのあと）',c2:1,items:[I('手ごねハンバーグ','1300'),I('スパグラ','1200'),I('ドリア','980',{q:1}),I('パングラタン（ミニ）','800'),I('カフェサンド','800'),I('スープ','500'),I('ライス or パン','260')]},
+right:[{title:'お食事（ランチのあと）',c2:1,items:[I('手ごねハンバーグ','1300'),I('スパグラ','1200'),I('ドリア','980',{q:1}),I('パングラタン（ミニ）','800'),I('カフェサンド','800'),I('スープ','500'),I('ライス','260'),I('パン','200')]},
 {title:'コーヒー・紅茶・お茶',c2:1,items:[I('ブレンドコーヒー','500'),I('アメリカン','500'),I('カフェオレ','550'),I('キャラメルオレ','550'),I('ダージリン','500'),I('アールグレイ','500'),I('ほうじ茶','450'),I('ほうじ茶オレ','500'),I('ロイヤルミルクティー','600'),I('マルコポーロ（紅茶）','700')]},
 {title:'ソフトドリンク',c2:1,items:[I('バナナジュース','500'),I('バナナシェイク','650'),I('ホットショコラ','600'),I('レモンソーダ','600'),I('季節のドリンク','600')]},
 {title:'お酒',c2:1,items:[I('ハートランド','700',{q:1}),I('グラスワイン','500',{q:1}),I('レモンサワー','600',{q:1}),I('スプリッツァー','650',{q:1}),I('ノンアルコールビール','500',{q:1})]}],
 foot:'水戸市見川町2536-5　TEL 029-244-9259　月曜・木曜定休'}};
 {
 const $=i=>document.getElementById(i),clone=o=>JSON.parse(JSON.stringify(o));
-const mig=s=>{if(s?.lunch&&!s.lunch.sauce){s.lunch.sauce=clone(INIT.lunch.sauce);if(Array.isArray(s.lunch.dishes)){for(const d of s.lunch.dishes)d.soup=SP();for(const[id,o,name]of[['marco',{x:3},'マルコプレート'],['hamburg',{x:45},'ハンバーグプレート']]){const n=INIT.lunch.dishes.find(d=>d.name===name),d=s.lunch.dishes.find(d=>JSON.stringify(d?.photo)===JSON.stringify(P(id,o)));if(!d)continue;d.photo=clone(n.photo);if(d.opt==='ジャポネーゼ／チーズ＆自家製トマト／アラビアータ')d.opt='';if(d.desc==='塩気はひかえめ。ご飯によく合います。ソースは3種類から')d.desc=n.desc}}}return s};
+const mig=s=>{const L=s?.lunch;if(L&&!L.single&&Array.isArray(L.other?.items)){const add=[],one=[];for(const i of L.other.items){if(/^\s*[+＋]/.test(i.price)||/ドリンク|デザート/.test(i.name))add.push(/^\d+$/.test(i.price)?{...i,price:'+'+i.price}:i);else if(i.name==='ライス or パン'&&i.price==='260')one.push({...i,name:'ライス'},{...i,name:'パン',price:'200'});else one.push(i)}L.other.items=add;delete L.other.c2;L.single={title:'単品',items:one};for(const c of[...(s.cafe?.left||[]),...(s.cafe?.right||[])])if(Array.isArray(c?.items))c.items=c.items.flatMap(i=>i.name==='ライス or パン'&&i.price==='260'?[{...i,name:'ライス'},{...i,name:'パン',price:'200'}]:[i]);if(typeof L.foot==='string')L.foot=L.foot.replace('追加のサラダは','単品のサラダは')}
+if(s?.lunch&&!s.lunch.sauce){s.lunch.sauce=clone(INIT.lunch.sauce);if(Array.isArray(s.lunch.dishes)){for(const d of s.lunch.dishes)d.soup=SP();for(const[id,o,name]of[['marco',{x:3},'マルコプレート'],['hamburg',{x:45},'ハンバーグプレート']]){const n=INIT.lunch.dishes.find(d=>d.name===name),d=s.lunch.dishes.find(d=>JSON.stringify(d?.photo)===JSON.stringify(P(id,o)));if(!d)continue;d.photo=clone(n.photo);if(d.opt==='ジャポネーゼ／チーズ＆自家製トマト／アラビアータ')d.opt='';if(d.desc==='塩気はひかえめ。ご飯によく合います。ソースは3種類から')d.desc=n.desc}}}return s};
 let S=clone(INIT),mine={},hist=[],fut=[],last=JSON.stringify(S),sel=null,cur=null,db=null,tm=0,zoom=0;
 const get=p=>p.split('.').reduce((o,k)=>o?.[k],S),up=p=>p.split('.').slice(0,-1).join('.');
 const put=(p,v)=>{get(up(p))[p.split('.').pop()]=v};
@@ -150,7 +152,7 @@ function draw(){
  $('pages').innerHTML=`<div class="sheet" data-n="1枚目（ランチ）"><header><h1>${T('lunch.title')}</h1><p>${T('lunch.sub')}</p></header>
 <div class="big4">${S.lunch.dishes.map((_,i)=>dish('lunch.dishes.'+i)).join('')}</div>
 <div class="low"><div><h2>${T('lunch.sauce.title')}</h2><div class="sau">${S.lunch.sauce.items.map((w,i)=>`<div class="w${cl(w)}" data-i="lunch.sauce.items.${i}"><b>${T(`lunch.sauce.items.${i}.name`,'名前')}</b>${T(`lunch.sauce.items.${i}.desc`,'説明')}</div>`).join('')}</div></div><div><h2>${T('lunch.wt')}</h2><div class="withp">${F('lunch.wp')}<div>${S.lunch.with.map((w,i)=>`<div class="w${cl(w)}" data-i="lunch.with.${i}"><b>${T(`lunch.with.${i}.name`,'名前')}</b>${T(`lunch.with.${i}.desc`,'説明')}</div>`).join('')}</div></div></div>
-${sec('lunch.other')}</div><footer>${T('lunch.foot')}</footer></div>
+<div class="ex">${sec('lunch.other')}${sec('lunch.single')}</div></div><footer>${T('lunch.foot')}</footer></div>
 <div class="sheet" data-n="2枚目（デザートとカフェ）"><header><h1>${T('cafe.title')}</h1><p>${T('cafe.sub')}</p></header>
 <div class="cafe"><div><div class="duo">${S.cafe.duo.map((d,i)=>`<div class="${cl(d)}" data-i="cafe.duo.${i}" data-fix>${F(`cafe.duo.${i}.photo`)}<p>${T(`cafe.duo.${i}.cap`,'写真の説明','chk')}</p></div>`).join('')}</div>
 ${S.cafe.left.map((_,i)=>sec('cafe.left.'+i)).join('')}</div>
